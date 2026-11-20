@@ -295,7 +295,9 @@
 			return;
 		}
 		const data = selected.getData(),
-			users = data.users || [];
+			users = ( data.authentication || [] )
+				.map( ( u ) => u && u.user )
+				.filter( Boolean );
 
 		this.currentPushTarget = data.key;
 		this.loadPages();
