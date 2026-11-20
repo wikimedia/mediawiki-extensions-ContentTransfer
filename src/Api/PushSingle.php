@@ -150,8 +150,9 @@ class PushSingle extends ApiBase {
 				'push-invalid-target'
 			);
 		}
-		if ( isset( $pushTarget['selectedUser'] ) && $target instanceof BotPassword ) {
-			$target->selectUser( $pushTarget['selectedUser' ] );
+		$authentication = $target->getAuthentication();
+		if ( isset( $pushTarget['selectedUser'] ) && $authentication instanceof BotPassword ) {
+			$authentication->selectUser( $pushTarget['selectedUser'] );
 		}
 		$this->target = $target;
 		$this->targetId = $pushTarget['id'];
