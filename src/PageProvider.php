@@ -157,7 +157,7 @@ class PageProvider {
 		if ( isset( $this->filterData['modifiedSince'] ) ) {
 			$sinceDate = static::getModifiedSinceDate( $this->filterData['modifiedSince' ] );
 			if ( $sinceDate !== null ) {
-				$conds[] = "rev_timestamp >= " . $db->timestamp( $sinceDate );
+				$conds[] = $db->expr( 'rev_timestamp', '>=', $db->timestamp( $sinceDate ) );
 			}
 		}
 		if (
