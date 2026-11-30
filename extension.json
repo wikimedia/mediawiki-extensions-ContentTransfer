@@ -9,7 +9,10 @@
 	"version": "3.2.0-alpha.1",
 	"descriptionmsg": "contenttransfer-extension-description",
 	"requires": {
-		"MediaWiki": ">= 1.43.0"
+		"MediaWiki": ">= 1.43.0",
+		"extensions": {
+			"OOJSPlus": "*"
+		}
 	},
 	"MessagesDirs": {
 		"ContentTransfer": "i18n"
