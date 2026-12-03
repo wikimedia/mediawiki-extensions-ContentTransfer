@@ -9,7 +9,7 @@
 	"version": "4.0.0-alpha",
 	"descriptionmsg": "contenttransfer-extension-description",
 	"requires": {
-		"MediaWiki": ">= 1.43.0",
+		"MediaWiki": ">= 1.47.0",
 		"extensions": {
 			"OOJSPlus": "*"
 		}
