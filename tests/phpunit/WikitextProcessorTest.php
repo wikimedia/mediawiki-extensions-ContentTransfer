@@ -36,7 +36,7 @@ class WikitextProcessorTest extends TestCase {
 	/**
 	 * @return array
 	 */
-	public function provideData(): array {
+	public static function provideData(): array {
 		return [
 			'Regular case with multiple different internal links' => [
 				// Initial content
