@@ -3,6 +3,7 @@
 namespace ContentTransfer\Hook;
 
 use MediaWiki\Installer\Hook\LoadExtensionSchemaUpdatesHook;
+use PopulatePushHistoryActor;
 
 class RunDatabaseUpdates implements LoadExtensionSchemaUpdatesHook {
 
@@ -22,5 +23,11 @@ class RunDatabaseUpdates implements LoadExtensionSchemaUpdatesHook {
 			'push_history',
 			"$dir/db/$dbType/push_history.sql"
 		);
+		$updater->addExtensionField(
+			'push_history',
+			'ph_actor',
+			"$dir/db/$dbType/push_history_actor_patch.sql"
+		);
+		$updater->addPostDatabaseUpdateMaintenance( PopulatePushHistoryActor::class );
 	}
 }

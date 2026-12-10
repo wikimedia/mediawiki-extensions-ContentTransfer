@@ -17,6 +17,7 @@ use MediaWiki\Revision\RevisionRenderer;
 use MediaWiki\Revision\SlotRecord;
 use MediaWiki\Title\Title;
 use MediaWiki\Title\TitleFactory;
+use MediaWiki\User\ActorNormalization;
 use Psr\Log\LoggerInterface;
 use RuntimeException;
 use Wikimedia\Rdbms\ILoadBalancer;
@@ -39,6 +40,7 @@ class PageContentProvider {
 	 * @param RepoGroup $repoGroup
 	 * @param ILoadBalancer $lb
 	 * @param LoggerInterface $logger
+	 * @param ActorNormalization $actorNormalization
 	 */
 	public function __construct(
 		private readonly Title $title,
@@ -47,7 +49,8 @@ class PageContentProvider {
 		private readonly TitleFactory $titleFactory,
 		private readonly RepoGroup $repoGroup,
 		private readonly ILoadBalancer $lb,
-		private readonly LoggerInterface $logger
+		private readonly LoggerInterface $logger,
+		private readonly ActorNormalization $actorNormalization
 	) {
 	}
 
@@ -251,7 +254,7 @@ class PageContentProvider {
 		if ( isset( $modificationData['onlyModified'] ) && $modificationData['onlyModified'] ) {
 			$pushHistory = new PushHistory(
 				$title, RequestContext::getMain()->getUser(), $target,
-				$this->lb, $this->revisionLookup
+				$this->lb, $this->revisionLookup, $this->actorNormalization
 			);
 			return $pushHistory->isChangedSinceLastPush();
 		}

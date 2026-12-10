@@ -19,6 +19,15 @@
 				}
 			},
 			{
+				"name": "ph_actor",
+				"type": "bigint",
+				"options": {
+					"unsigned": true,
+					"notnull": true,
+					"default": 0
+				}
+			},
+			{
 				"name": "ph_target",
 				"type": "binary",
 				"options": {
