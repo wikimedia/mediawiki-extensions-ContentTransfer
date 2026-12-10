@@ -4,5 +4,6 @@
 -- See https://www.mediawiki.org/wiki/Manual:Schema_changes
 CREATE TABLE /*_*/push_history (
   ph_page INTEGER NOT NULL, ph_user INTEGER NOT NULL,
+  ph_actor BIGINT UNSIGNED DEFAULT 0 NOT NULL,
   ph_target BLOB NOT NULL, ph_timestamp BLOB NOT NULL
 );

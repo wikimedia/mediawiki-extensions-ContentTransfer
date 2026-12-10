@@ -5,6 +5,7 @@
 CREATE TABLE /*_*/push_history (
   ph_page INT NOT NULL,
   ph_user INT NOT NULL,
+  ph_actor BIGINT UNSIGNED DEFAULT 0 NOT NULL,
   ph_target VARBINARY(255) NOT NULL,
   ph_timestamp BINARY(14) NOT NULL
 ) /*$wgDBTableOptions*/;

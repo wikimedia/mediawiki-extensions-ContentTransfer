@@ -8,6 +8,7 @@ use MediaWiki\Language\Language;
 use MediaWiki\Revision\RevisionLookup;
 use MediaWiki\Title\NamespaceInfo;
 use MediaWiki\Title\Title;
+use MediaWiki\User\ActorNormalization;
 use MediaWiki\User\User;
 use Psr\Log\LoggerInterface;
 use Wikimedia\Rdbms\ILoadBalancer;
@@ -24,6 +25,7 @@ class PagePusherFactory {
 	 * @param ILoadBalancer $lb
 	 * @param RevisionLookup $revisionLookup
 	 * @param LoggerInterface $logger
+	 * @param ActorNormalization $actorNormalization
 	 */
 	public function __construct(
 		private readonly AuthenticatedRequestHandlerFactory $requestHandlerFactory,
@@ -34,7 +36,8 @@ class PagePusherFactory {
 		private readonly HookContainer $hookContainer,
 		private readonly ILoadBalancer $lb,
 		private readonly RevisionLookup $revisionLookup,
-		private readonly LoggerInterface $logger
+		private readonly LoggerInterface $logger,
+		private readonly ActorNormalization $actorNormalization
 	) {
 	}
 
@@ -75,7 +78,8 @@ class PagePusherFactory {
 			$user,
 			$target,
 			$this->lb,
-			$this->revisionLookup
+			$this->revisionLookup,
+			$this->actorNormalization
 		);
 	}
 }

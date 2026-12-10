@@ -45,7 +45,8 @@ return [
 			$services->getTitleFactory(),
 			$services->getRepoGroup(),
 			$services->getDBLoadBalancer(),
-			LoggerFactory::getInstance( 'ContentTransfer' )
+			LoggerFactory::getInstance( 'ContentTransfer' ),
+			$services->getActorNormalization()
 		);
 	},
 	'ContentTransfer.PagePusherFactory' => static function ( MediaWikiServices $services ) {
@@ -58,7 +59,8 @@ return [
 			$services->getHookContainer(),
 			$services->getDBLoadBalancer(),
 			$services->getRevisionLookup(),
-			LoggerFactory::getInstance( 'ContentTransfer' )
+			LoggerFactory::getInstance( 'ContentTransfer' ),
+			$services->getActorNormalization()
 		);
 	}
 ];

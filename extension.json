@@ -64,6 +64,9 @@
 	"AutoloadNamespaces": {
 		"ContentTransfer\\": "src/"
 	},
+	"AutoloadClasses": {
+		"PopulatePushHistoryActor": "maintenance/PopulatePushHistoryActor.php"
+	},
 	"APIModules": {
 		"content-transfer-get-pages": {
 			"class": "\\ContentTransfer\\Api\\GetPages",
