@@ -5,7 +5,6 @@
 			"Tauqeerkhansurani"
 		]
 	},
-	"contenttransfer-selection-toggle-btn-label": "سبھ چݨو",
 	"contenttransfer-extension-description": "ہک وکی توں ٻئی وکی تے مواد بھیڄݨ چالو کریندی ہے",
 	"contenttransfer": "مواد منتقلی",
 	"contenttransfer-text-filter-input-label": "صفحہ ناں",
@@ -84,6 +83,7 @@
 	"contenttransfer-filter-panel-label": "فلٹر",
 	"contenttransfer-filter-toggle-btn-hide": "لُکاؤ",
 	"contenttransfer-filter-toggle-btn-show": "ݙکھاؤ",
+	"contenttransfer-selection-toggle-btn-label": "سبھ چݨو",
 	"contenttransfer-transfer-wiki-heading-label": "وکی تے منتقل کرو",
 	"contenttransfer-push-failed": "منتقلی ناکام: $1",
 	"contenttransfer-preflight-failed": "منتقلی اگوں کائنی ودھ سڳدی: تصدیق یا CSRF ٹوکن گم ہے",
