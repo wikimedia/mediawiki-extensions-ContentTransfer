@@ -59,7 +59,7 @@
 	"contenttransfer-ns-main": "(اصلی)",
 	"contenttransfer-generic-error": "خطایی رخ داد!",
 	"contenttransfer-include-related": "شامل‌شدن صفحه‌ها مرتبط",
-	"contenttransfer-modified-since-label": "تغییر یافته از",
+	"contenttransfer-modified-since-label": "اصلاح‌شده از",
 	"apihelp-content-transfer-get-pages-summary": "تمام صفحه‌هایی که بر پایهٔ پالایه‌های واردشده قابل واکشی هستند را فهرست می‌کند",
 	"contenttransfer-apihelp-param-pushtarget": "دریافت نام ویکی",
 	"contenttransfer-apihelp-param-target": "دریافت نام ویکی",
